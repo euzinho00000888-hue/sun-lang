@@ -17,8 +17,8 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/euzinho00000888-hue/sun"
-Repository = "https://github.com/euzinho00000888-hue/sun"
+Homepage = "https://github.com/euzinho00000888-hue/sun-lang"
+Repository = "https://github.com/euzinho00000888-hue/sun-lang"
 
 [project.scripts]
 sun = "sunlang.cli:main"

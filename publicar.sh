@@ -23,9 +23,9 @@ git commit -m "Sun: pacote pip e comando sun" || true
 if git remote get-url origin >/dev/null 2>&1; then
   git push -u origin main
 else
-  gh repo create sun --public --source=. --remote=origin --push
+  gh repo create sun-lang --public --source=. --remote=origin --push
 fi
 
 echo
 echo "Pronto! Instale com:"
-echo "  pip install git+https://github.com/$USUARIO/sun.git"
+echo "  pip install git+https://github.com/$USUARIO/sun-lang.git"

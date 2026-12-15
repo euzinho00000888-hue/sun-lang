@@ -5,7 +5,7 @@ Linguagem de programação em português (aceita palavras-chave em inglês tamb�
 ## Instalar
 
 ```bash
-pip install git+https://github.com/euzinho00000888-hue/sun.git
+pip install git+https://github.com/euzinho00000888-hue/sun-lang.git
 ```
 
 Precisa do Python 3.8+ e do `git`. Para atualizar depois: `sun atualizar`.
@@ -61,7 +61,7 @@ Para publicar, suba o `.py` num repositório e compartilhe o link (ou o `github:
 ## Desenvolvimento
 
 ```bash
-git clone https://github.com/euzinho00000888-hue/sun.git && cd sun
+git clone https://github.com/euzinho00000888-hue/sun-lang.git && cd sun-lang
 pip install -e .
 python tests/testar.py
 ```
