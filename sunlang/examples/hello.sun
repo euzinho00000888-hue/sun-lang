@@ -1,0 +1,24 @@
+# Olá, Sun!  (a Sun aceita palavras-chave em português e em inglês)
+seja nome = "mundo"
+escreva("Olá, ${nome}!")
+
+importar "math"
+para i em intervalo(1, 6) {
+    escreva("${i}! =", math.fatorial(i))
+}
+
+importar "lista"
+seja quadrados = lista.mapear([1, 2, 3, 4], func(x) { retorne x * x })
+escreva("quadrados:", quadrados)
+
+# dicionários
+seja pessoa = {nome: "Ana", idade: 30}
+pessoa.idade += 1
+escreva(pessoa, chaves(pessoa))
+
+# tratamento de erros
+tente {
+    escreva(10 / 0)
+} capture erro {
+    escreva("Capturado:", erro)
+}

@@ -1,0 +1,40 @@
+# Biblioteca matemática da Sun  ->  importar "math"
+seja PI = 3.141592653589793
+seja E = 2.718281828459045
+
+func quadrado(x) { retorne x * x }
+
+func fatorial(n) {
+    se n <= 1 { retorne 1 }
+    retorne n * fatorial(n - 1)
+}
+
+func fib(n) {
+    seja a = 0
+    seja b = 1
+    para i em intervalo(n) {
+        seja t = a + b
+        a = b
+        b = t
+    }
+    retorne a
+}
+
+func mdc(a, b) {
+    enquanto b != 0 {
+        seja t = b
+        b = a % b
+        a = t
+    }
+    retorne a
+}
+
+func primo(n) {
+    se n < 2 { retorne falso }
+    seja i = 2
+    enquanto i * i <= n {
+        se n % i == 0 { retorne falso }
+        i += 1
+    }
+    retorne verdadeiro
+}

@@ -1,0 +1,5 @@
+# Usa o plugin de exemplo da pasta plugins/
+importar "ola"
+escreva(ola.saudar("Sun"))
+escreva(ola.aplicar_duas_vezes(func(x) { retorne x * 3 }, 2))
+escreva("versão do plugin:", ola.versao)

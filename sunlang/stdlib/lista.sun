@@ -1,0 +1,28 @@
+# Funções de ordem superior  ->  importar "lista"
+func mapear(l, f) {
+    seja r = []
+    para x em l { adicionar(r, f(x)) }
+    retorne r
+}
+
+func filtrar(l, f) {
+    seja r = []
+    para x em l { se f(x) { adicionar(r, x) } }
+    retorne r
+}
+
+func reduzir(l, f, inicial) {
+    seja acc = inicial
+    para x em l { acc = f(acc, x) }
+    retorne acc
+}
+
+func todos(l, f) {
+    para x em l { se nao f(x) { retorne falso } }
+    retorne verdadeiro
+}
+
+func algum(l, f) {
+    para x em l { se f(x) { retorne verdadeiro } }
+    retorne falso
+}

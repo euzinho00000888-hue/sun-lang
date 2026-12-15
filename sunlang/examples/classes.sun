@@ -1,0 +1,13 @@
+classe Animal {
+    func iniciar(nome) { isto.nome = nome }
+    func falar() { escreva("${isto.nome} faz um som") }
+}
+
+classe Cachorro herda Animal {
+    func falar() { escreva("${isto.nome} diz: au au!") }
+}
+
+seja bicho = Animal("Gato")
+seja rex = Cachorro("Rex")
+bicho.falar()
+rex.falar()

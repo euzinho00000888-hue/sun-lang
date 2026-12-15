@@ -1,0 +1,46 @@
+
+# ADIVINHE O NUMERO
+# Feito em Sun 1.0
+
+escreva("================================")
+escreva("       ADIVINHE O NUMERO")
+escreva("================================")
+escreva("Descubra o numero secreto!")
+escreva("Voce tem 7 tentativas.")
+escreva("")
+
+seja secreto = sorteio(1, 100)
+seja tentativas = 7
+seja venceu = falso
+
+enquanto tentativas > 0 {
+    escreva("")
+    escreva("Tentativas restantes: ${tentativas}")
+
+    seja palpite = numero(leia("Seu palpite: "))
+
+    se palpite == secreto {
+        escreva("")
+        escreva("VOCE ACERTOU!")
+        venceu = verdadeiro
+        pare
+    } senao se palpite < secreto {
+        escreva("Muito baixo! Tente um numero maior.")
+    } senao {
+        escreva("Muito alto! Tente um numero menor.")
+    }
+
+    tentativas -= 1
+}
+
+se venceu {
+    escreva("Parabens! Voce venceu!")
+} senao {
+    escreva("")
+    escreva("Fim de jogo!")
+    escreva("O numero era ${secreto}.")
+}
+
+escreva("")
+escreva("Obrigado por jogar!")
+
